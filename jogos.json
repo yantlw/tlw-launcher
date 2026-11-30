@@ -38,12 +38,12 @@
       "icone": "https://raw.githubusercontent.com/yantlw/tlw-launcher/main/imagens/6234c111-28ba-4310-bb7a-b2493d-mwh1wt2l.png",
       "lancadoEm": "2026-11-03T15:00:00.000Z",
       "android": {
-        "url": "https://github.com/yantlw/bar-do-char--fighter/releases/download/android-v0.2.2-202/bar-do-char--fighter-android-0.2.2.apk",
-        "tamanho": 50899517,
+        "url": "https://github.com/yantlw/bar-do-char--fighter/releases/download/android-v0.3.0-300/bar-do-char--fighter-android-0.3.0.apk",
+        "tamanho": 67040043,
         "pacote": "com.tlwgames.superbardocharafighter",
-        "versaoCodigo": 202,
-        "versaoNome": "0.2.2",
-        "publicadoEm": "2026-11-22T17:08:31.956Z"
+        "versaoCodigo": 300,
+        "versaoNome": "0.3.0",
+        "publicadoEm": "2026-11-30T08:07:30.171Z"
       }
     },
     {
