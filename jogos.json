@@ -38,12 +38,12 @@
       "icone": "https://raw.githubusercontent.com/yantlw/tlw-launcher/main/imagens/6234c111-28ba-4310-bb7a-b2493d-mwh1wt2l.png",
       "lancadoEm": "2026-11-03T15:00:00.000Z",
       "android": {
-        "url": "https://github.com/yantlw/bar-do-char--fighter/releases/download/android-v0.4.1-278/bar-do-char--fighter-android-0.4.1.apk",
-        "tamanho": 266757723,
+        "url": "https://github.com/yantlw/bar-do-char--fighter/releases/download/android-v0.4.2-284/bar-do-char--fighter-android-0.4.2.apk",
+        "tamanho": 321570395,
         "pacote": "games.tlw.sbdcf",
-        "versaoCodigo": 278,
-        "versaoNome": "0.4.1",
-        "publicadoEm": "2026-12-15T22:32:29.092Z"
+        "versaoCodigo": 284,
+        "versaoNome": "0.4.2",
+        "publicadoEm": "2026-12-24T23:00:49.219Z"
       }
     },
     {
